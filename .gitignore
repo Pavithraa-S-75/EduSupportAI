@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/data/*.json
+backend/data/*.corrupt-*
+backend/.env
+.env
+.env.*
+!.env.example
+backend/.env.*
+.venv/
+__pycache__/
+*.py[cod]
+ml-service/.venv/
+ml-service/models/
